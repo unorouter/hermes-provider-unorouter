@@ -1,6 +1,6 @@
 name: unorouter
 kind: model-provider
-version: 0.1.0
+version: 0.1.1
 description: UnoRouter, an OpenAI-compatible gateway with prepaid and free models
 author: UnoRouter
 requires_hermes: ">=0.21.6"
