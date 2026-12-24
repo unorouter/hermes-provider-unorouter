@@ -1,0 +1,10 @@
+name: unorouter
+kind: model-provider
+version: 0.1.0
+description: UnoRouter, an OpenAI-compatible gateway with prepaid and free models
+author: UnoRouter
+requires_hermes: ">=0.21.6"
+requires_env:
+  - name: UNOROUTER_API_KEY
+    url: https://unorouter.com/en/token
+    secret: true
